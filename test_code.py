@@ -6,7 +6,7 @@ import simpleaudio as sa
 from TTS.api import TTS
 import os
 
-# 🔹 1. Whisper modeli (STT)
+# 🔹 1. Whisper modeli (STT) nicat salam
 print("🔄 Whisper modeli yüklənir...")
 stt_model = whisper.load_model("small")
 print("✅ Whisper hazırdır.")
